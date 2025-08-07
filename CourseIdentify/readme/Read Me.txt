@@ -1,0 +1,63 @@
+HACKATHON PROJECT TOPIC:  IDENTIFY COURSES
+
+
+CONTENTS OF THE FILE
+---------------------
+1. Introduction
+2. Project Description
+3. Pre-requisites
+4. Tools Used
+5. Procedure for accessing
+6. Report
+
+Introduction:
+-------------
+The main objective of the project is to implement testing procedures to get the required information and verifying it as expected or not. It requires implementation of data provider concept and POM testing design pattern.
+
+
+Project Description:
+--------------------
+I am using the coursera.com website. We need to test the functionality search option, Capture warning message, store in list, get the count of each language and levels, Filling form. The possible scenario of this project is described as below.
+
+1. Search for web development courses for Beginners level & English Language and extract the course names, total learning hours & rating for first 2 courses
+2. Look for Language Learning; Extract all the languages and different levels with its total count & display them
+3. In Home page, go to "For Enterprise"; Look into Courses for Campus under Product; Fill the  "Ready to transform" form with any one input invalid    (example: email); Capture the error message.
+
+Pre-requisites:
+----------------
+-URL: https://www.coursera.com/
+
+
+Frameworks & Tools Used:
+------------------------
+- Selenium Web Driver 
+- TestNG 
+- Java
+- POM 
+- HTML Extent Report
+- Excel POI
+
+
+Procedure for accessing:
+------------------------
+1.Open the Coursera page using https://www.coursera.com/ 
+2.Search for Web development
+3.Extract the two courses having language english and level is beginner
+4.Go to homepage and open language learning and display count of levels and languages and display it in console
+5.Again go to homepage and open coursera for campus
+6.Open the contact us and fill the form with having email input field as invalid
+7.Then submit  the form and capture the error message displayed 
+8.closing the browser
+
+
+
+To Run the Project:
+-------------------
+ Run the program file using TestNG.
+
+
+Report:
+--------
+To access the Report generated, reach the path of folder : \CourseIdentify\result 
+1.HTML Report -   \CourseIdentify\result\Report_2023.06.015.24.47.html
+-HTML Report URL- file:///C:/Users/2271326/eclipse-workspace/2271326_Akanksha_Arolkar/2271326-IDENTIFY-COURSES-Akanksha/result/Report.html
